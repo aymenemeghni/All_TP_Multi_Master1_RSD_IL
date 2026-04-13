@@ -1,0 +1,2 @@
+Convolution et Filtres
+Ici, on implémente manuellement la convolution (sans cv2.filter2D).

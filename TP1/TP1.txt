@@ -1,0 +1,1 @@
+Manipulation de base (OpenCV, Numpy, Matplotlib)
